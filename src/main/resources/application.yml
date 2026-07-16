@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: ai-companion
+
+server:
+  port: 8080
+
+companion:
+  name: Astra
+  user-title: Captain
+  maximum-history-messages: 20
+
+  open-ai:
+    api-key: ${OPENAI_API_KEY:}
+    model: ${OPENAI_MODEL:gpt-5-mini}
+    base-url: ${OPENAI_BASE_URL:https://api.openai.com}
+    maximum-output-tokens: 1000
